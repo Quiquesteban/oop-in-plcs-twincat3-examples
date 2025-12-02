@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0200">
+  <fileHeader companyName="Beckhoff Automation GmbH" productName="TwinCAT PLC Control" productVersion="3.5.20.20" creationDateTime="2025-12-02T15:02:22.6314678" />
+  <contentHeader name="Untitled1" modificationDateTime="2025-12-02T15:02:22.6314678">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1" />
+      </fbd>
+      <ld>
+        <scaling x="1" y="1" />
+      </ld>
+      <sfc>
+        <scaling x="1" y="1" />
+      </sfc>
+    </coordinateInfo>
+    <addData>
+      <data name="http://www.3s-software.com/plcopenxml/projectinformation" handleUnknown="implementation">
+        <ProjectInformation />
+      </data>
+    </addData>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="MAIN_Encapsulation" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="fbMotorA">
+              <type>
+                <derived name="FB_MotorA" />
+              </type>
+            </variable>
+            <variable name="fbMotorB">
+              <type>
+                <derived name="FB_MotorB" />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM MAIN_Encapsulation
+VAR
+	fbMotorA 	: FB_MotorA;
+	fbMotorB 	: FB_MotorB;
+END_VAR</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">fbMotorA.mStart();
+fbMotorA.mSetSpeed(1500);
+
+fbMotorB.mStart();
+fbMotorB.mSetSpeed(4000);</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM MAIN_Encapsulation
+VAR
+	fbMotorA 	: FB_MotorA;
+	fbMotorB 	: FB_MotorB;
+END_VAR</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
+            <ObjectId>45ae35c4-c0c4-41fb-a6a1-7083ab958d95</ObjectId>
+          </data>
+        </addData>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+  <addData>
+    <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
+      <ProjectStructure>
+        <Object Name="MAIN_Encapsulation" ObjectId="45ae35c4-c0c4-41fb-a6a1-7083ab958d95" />
+      </ProjectStructure>
+    </data>
+  </addData>
+</project>
