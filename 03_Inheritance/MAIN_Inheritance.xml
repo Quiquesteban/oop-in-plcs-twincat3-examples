@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0200">
+  <fileHeader companyName="Beckhoff Automation GmbH" productName="TwinCAT PLC Control" productVersion="3.5.20.20" creationDateTime="2025-12-02T14:47:02.8883868" />
+  <contentHeader name="Untitled1" modificationDateTime="2025-12-02T14:47:02.8913849">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1" />
+      </fbd>
+      <ld>
+        <scaling x="1" y="1" />
+      </ld>
+      <sfc>
+        <scaling x="1" y="1" />
+      </sfc>
+    </coordinateInfo>
+    <addData>
+      <data name="http://www.3s-software.com/plcopenxml/projectinformation" handleUnknown="implementation">
+        <ProjectInformation />
+      </data>
+    </addData>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="MAIN_Inheritance" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="fbMotorA">
+              <type>
+                <derived name="FB_MotorA" />
+              </type>
+            </variable>
+            <variable name="fbMotorB">
+              <type>
+                <derived name="FB_MotorB" />
+              </type>
+            </variable>
+            <variable name="fbMotorC">
+              <type>
+                <derived name="FB_MotorC" />
+              </type>
+            </variable>
+            <variable name="fbMotorD">
+              <type>
+                <derived name="FB_MotorD" />
+              </type>
+            </variable>
+            <variable name="fbMotorE">
+              <type>
+                <derived name="FB_MotorE" />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM MAIN_Inheritance
+VAR
+	fbMotorA 	: FB_MotorA;
+	fbMotorB 	: FB_MotorB;
+	fbMotorC 	: FB_MotorC;
+	fbMotorD 	: FB_MotorD;
+	fbMotorE 	: FB_MotorE;
+END_VAR</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">fbMotorA.mSetSpeed(1500);
+fbMotorB.mSetSpeed(4000);
+fbMotorC.mSetSpeed(25000);
+fbMotorD.mSetSpeed(-200);
+fbMotorE.mSetSpeed(1000);</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM MAIN_Inheritance
+VAR
+	fbMotorA 	: FB_MotorA;
+	fbMotorB 	: FB_MotorB;
+	fbMotorC 	: FB_MotorC;
+	fbMotorD 	: FB_MotorD;
+	fbMotorE 	: FB_MotorE;
+END_VAR</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
+            <ObjectId>45ae35c4-c0c4-41fb-a6a1-7083ab958d95</ObjectId>
+          </data>
+        </addData>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+  <addData>
+    <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
+      <ProjectStructure>
+        <Object Name="MAIN_Inheritance" ObjectId="45ae35c4-c0c4-41fb-a6a1-7083ab958d95" />
+      </ProjectStructure>
+    </data>
+  </addData>
+</project>
