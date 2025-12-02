@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0200">
+  <fileHeader companyName="Beckhoff Automation GmbH" productName="TwinCAT PLC Control" productVersion="3.5.20.20" creationDateTime="2025-12-02T22:18:01.1024386" />
+  <contentHeader name="Untitled1" modificationDateTime="2025-12-02T22:18:01.1024386">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1" />
+      </fbd>
+      <ld>
+        <scaling x="1" y="1" />
+      </ld>
+      <sfc>
+        <scaling x="1" y="1" />
+      </sfc>
+    </coordinateInfo>
+    <addData>
+      <data name="http://www.3s-software.com/plcopenxml/projectinformation" handleUnknown="implementation">
+        <ProjectInformation />
+      </data>
+    </addData>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="FB_MotorA" pouType="functionBlock">
+        <interface>
+          <localVars>
+            <variable name="fInternalSpeed">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_MotorA
+VAR
+	fInternalSpeed : LREAL;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml" />
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/method" handleUnknown="implementation">
+            <Method name="mSetSpeed" ObjectId="ef489f37-5140-4c31-9ca6-e0f1a5c415e2">
+              <interface>
+                <returnType>
+                  <LREAL />
+                </returnType>
+                <inputVars>
+                  <variable name="fSpeed">
+                    <type>
+                      <LREAL />
+                    </type>
+                  </variable>
+                  <addData>
+                    <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                      <InterfaceAsPlainText>
+                        <xhtml xmlns="http://www.w3.org/1999/xhtml">{warning 'Add method implementation '}
+METHOD mSetSpeed : LREAL
+VAR_INPUT
+	fSpeed	: LREAL;
+END_VAR
+
+
+</xhtml>
+                      </InterfaceAsPlainText>
+                    </data>
+                  </addData>
+                </inputVars>
+              </interface>
+              <body>
+                <ST>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">fInternalSpeed := fSpeed;
+
+</xhtml>
+                </ST>
+              </body>
+              <InterfaceAsPlainText>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">{warning 'Add method implementation '}
+METHOD mSetSpeed : LREAL
+VAR_INPUT
+	fSpeed	: LREAL;
+END_VAR
+
+
+</xhtml>
+              </InterfaceAsPlainText>
+              <addData />
+            </Method>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/method" handleUnknown="implementation">
+            <Method name="mStart" ObjectId="07f8061d-bbbf-45ed-b3bd-b8e4c59e5f93">
+              <interface>
+                <returnType>
+                  <BOOL />
+                </returnType>
+                <localVars>
+                  <variable name="bRunning">
+                    <type>
+                      <BOOL />
+                    </type>
+                    <initialValue>
+                      <simpleValue value="TRUE" />
+                    </initialValue>
+                  </variable>
+                  <variable name="bStart">
+                    <type>
+                      <BOOL />
+                    </type>
+                    <initialValue>
+                      <simpleValue value="TRUE" />
+                    </initialValue>
+                  </variable>
+                  <addData>
+                    <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                      <InterfaceAsPlainText>
+                        <xhtml xmlns="http://www.w3.org/1999/xhtml">{warning 'Add method implementation '}
+METHOD mStart : BOOL
+VAR
+	bRunning : BOOL := TRUE;
+    bStart 	: BOOL := TRUE;
+END_VAR</xhtml>
+                      </InterfaceAsPlainText>
+                    </data>
+                  </addData>
+                </localVars>
+              </interface>
+              <body>
+                <ST>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">bRunning := TRUE;
+bStart := NOT bRunning;</xhtml>
+                </ST>
+              </body>
+              <InterfaceAsPlainText>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">{warning 'Add method implementation '}
+METHOD mStart : BOOL
+VAR
+	bRunning : BOOL := TRUE;
+    bStart 	: BOOL := TRUE;
+END_VAR</xhtml>
+              </InterfaceAsPlainText>
+              <addData />
+            </Method>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/method" handleUnknown="implementation">
+            <Method name="mStop" ObjectId="7fee5361-9380-4d61-ba7c-82b754bfe23b">
+              <interface>
+                <returnType>
+                  <BOOL />
+                </returnType>
+              </interface>
+              <body>
+                <ST>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml" />
+                </ST>
+              </body>
+              <InterfaceAsPlainText>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">{warning 'Add method implementation '}
+METHOD mStop : BOOL
+</xhtml>
+              </InterfaceAsPlainText>
+              <addData />
+            </Method>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_MotorA
+VAR
+	fInternalSpeed : LREAL;
+END_VAR
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+          <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
+            <ObjectId>f1f12808-7b1b-4115-82c4-6d2e0ffee988</ObjectId>
+          </data>
+        </addData>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+  <addData>
+    <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
+      <ProjectStructure>
+        <Object Name="FB_MotorA" ObjectId="f1f12808-7b1b-4115-82c4-6d2e0ffee988">
+          <Object Name="mSetSpeed" ObjectId="ef489f37-5140-4c31-9ca6-e0f1a5c415e2" />
+          <Object Name="mStart" ObjectId="07f8061d-bbbf-45ed-b3bd-b8e4c59e5f93" />
+          <Object Name="mStop" ObjectId="7fee5361-9380-4d61-ba7c-82b754bfe23b" />
+        </Object>
+      </ProjectStructure>
+    </data>
+  </addData>
+</project>
